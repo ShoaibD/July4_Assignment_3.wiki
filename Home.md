@@ -1,5 +1,5 @@
 # Music Recommendation System
-## 🚀 Project Overview
+# 🚀 Project Overview
 
 Lucy is an intelligent, scalable, and open-source music recommendation engine built to personalize your music experience. Utilizing advanced machine learning techniques, Lucy suggests tracks tailored to your listening habits, making discovery effortless and enjoyable.
 
@@ -63,7 +63,7 @@ After installation, you can run Lucy’s recommendation API:
 bash
 Copy
 
-## flask run
+ flask run
  or if using FastAPI
 uvicorn main:app --reload
 
