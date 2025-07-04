@@ -3,7 +3,7 @@
 We'd love to hear from you! Whether you have questions, feedback, or want to contribute, feel free to reach out.
 
 ## General Inquiries
-- 📧 Email: [your.email@example.com](mailto:your.email@example.com)
+- 📧 Email: [shoaib.danish@triosstudent.com](mailto:shoaib.danish@triosstudent.com)
 
 ## Support & Issues
 - 📌 Create an issue on GitHub: [Lucy GitHub Repository Issues](https://github.com/yourusername/lucy/issues)
