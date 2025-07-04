@@ -1,8 +1,8 @@
 # Lucy - Music Recommendation System
-🚀 Project Overview
+# 🚀 Project Overview
 
 Lucy is an intelligent, scalable, and open-source music recommendation engine built to personalize your music experience. Utilizing advanced machine learning techniques, Lucy suggests tracks tailored to your listening habits, making discovery effortless and enjoyable.
-## 📚 Table of Contents
+# 📚 Table of Contents
 
     [Project Description](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#project-description)
     [Installation](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#installation)
@@ -11,10 +11,10 @@ Lucy is an intelligent, scalable, and open-source music recommendation engine bu
     [Credits](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#credits)
     [License](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#license)
 
-## 📝 Project Description
+# 📝 Project Description
 
 Lucy leverages collaborative filtering, content-based filtering, and real-time data analysis to generate personalized music recommendations. Designed with extensibility in mind, it integrates seamlessly with popular music APIs like Spotify and Last.fm. Whether you're a developer, researcher, or music lover, Lucy aims to enhance music discovery with AI.
-🖥️ Installation
+## 🖥️ Installation
 
 Follow these steps to set up Lucy locally:
 Prerequisites:
@@ -61,14 +61,14 @@ After installation, you can run Lucy’s recommendation API:
 bash
 Copy
 
-# flask run
-# or if using FastAPI
+## flask run
+ or if using FastAPI
 uvicorn main:app --reload
 
 Navigate to http://localhost:5000 (or the port shown) to access the recommendation interface.
 
 Customize as needed with your API keys, datasets, or environments.
-🤝 Contributing
+# 🤝 Contributing
 
 Contributions are welcome! Here’s how you can help:
 
