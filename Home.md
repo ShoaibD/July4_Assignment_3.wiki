@@ -2,7 +2,7 @@
 🚀 Project Overview
 
 Lucy is an intelligent, scalable, and open-source music recommendation engine built to personalize your music experience. Utilizing advanced machine learning techniques, Lucy suggests tracks tailored to your listening habits, making discovery effortless and enjoyable.
-📚 Table of Contents
+## 📚 Table of Contents
 
     [Project Description](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#project-description)
     [Installation](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#installation)
@@ -11,7 +11,7 @@ Lucy is an intelligent, scalable, and open-source music recommendation engine bu
     [Credits](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#credits)
     [License](https://chat.chatbotapp.ai/chats/-OULDFVBAPnWIe23vvTL?model=4o-mini#license)
 
-# 📝 Project Description
+## 📝 Project Description
 
 Lucy leverages collaborative filtering, content-based filtering, and real-time data analysis to generate personalized music recommendations. Designed with extensibility in mind, it integrates seamlessly with popular music APIs like Spotify and Last.fm. Whether you're a developer, researcher, or music lover, Lucy aims to enhance music discovery with AI.
 🖥️ Installation
@@ -22,7 +22,7 @@ Prerequisites:
     Python 3.8 or higher
     pip
 
-# Steps:
+## Steps:
 
     Clone the repository:
     bash
@@ -31,7 +31,7 @@ Prerequisites:
 git clone https://github.com/yourusername/lucy.git
 cd lucy
 
-# Create and activate a virtual environment:
+## Create and activate a virtual environment:
 
     On Unix/Mac:
     bash
@@ -40,14 +40,14 @@ cd lucy
 python -m venv env
 source env/bin/activate
 
-# On Windows:
+## On Windows:
 bash
 Copy
 
     python -m venv env
     .\env\Scripts\activate
 
-# Install dependencies:
+## Install dependencies:
 
 Install GIF 
 bash
@@ -61,7 +61,7 @@ After installation, you can run Lucy’s recommendation API:
 bash
 Copy
 
-flask run
+# flask run
 # or if using FastAPI
 uvicorn main:app --reload
 
@@ -79,6 +79,7 @@ Contributions are welcome! Here’s how you can help:
     Open a pull request
 
 Please ensure your code adheres to the project's coding standards. Read our [Contributing Guidelines](https://chat.chatbotapp.ai/chats/CONTRIBUTING.md) for more details.
+
 # 🌟 Credits
 
 Special thanks to the contributors and open-source community members who made Lucy possible:
@@ -88,6 +89,7 @@ Special thanks to the contributors and open-source community members who made Lu
     [@username3](https://github.com/username3)
 
 Your efforts and ideas helped shape this project!
+
 # 📜 License
 
 This project is licensed under the MIT License — see the [LICENSE](https://chat.chatbotapp.ai/chats/LICENSE) file for details.
