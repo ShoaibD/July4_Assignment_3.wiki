@@ -1,4 +1,4 @@
-# Lucy - Music Recommendation System
+# Music Recommendation System
 # 🚀 Project Overview
 
 Lucy is an intelligent, scalable, and open-source music recommendation engine built to personalize your music experience. Utilizing advanced machine learning techniques, Lucy suggests tracks tailored to your listening habits, making discovery effortless and enjoyable.
