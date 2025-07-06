@@ -3,8 +3,8 @@
 We'd love to hear from you! Whether you have questions, feedback, or want to contribute, feel free to reach out.
 
 ## Get in Touch
-- **GitHub Repository:** [https://github.com/yourusername/lucy](https://github.com/yourusername/lucy)
-- **Email:** [your.email@example.com](mailto:your.email@example.com)
+- **GitHub Repository:** [https://github.com/yourusername/lucy](https://github.com/ShoaibD)
+- **Email:** [shoaib.danish@triosstudent.com](mailto:shoaib.danish@triosstudent.com)
 - **Twitter:** [@yourtwitter](https://twitter.com/yourtwitter)
 - **LinkedIn:** [yourlinkedinprofile](https://linkedin.com/in/yourprofile)
 
@@ -28,7 +28,7 @@ We'd love to hear from you! Whether you have questions, feedback, or want to con
 - 📧 Email: [shoaib.danish@triosstudent.com](mailto:shoaib.danish@triosstudent.com)
 
 ## Support & Issues
-- 📌 Create an issue on GitHub: [Lucy GitHub Repository Issues](https://github.com/yourusername/lucy/issues)
+- 📌 Create an issue on GitHub: [Lucy GitHub Repository Issues](https://github.com/ShoaibD/issues)
 
 ## Collaborate & Contribute
 - 🙌 Fork the repository, submit pull requests, or join our discussions!
