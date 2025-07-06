@@ -3,10 +3,10 @@
 We'd love to hear from you! Whether you have questions, feedback, or want to contribute, feel free to reach out.
 
 ## Get in Touch
-- **GitHub Repository:** [https://github.com/yourusername/lucy](https://github.com/ShoaibD)
+- **GitHub Repository:** [https://github.com/ShoaibD]
 - **Email:** [shoaib.danish@triosstudent.com](mailto:shoaib.danish@triosstudent.com)
 - **Twitter:** [@yourtwitter](https://twitter.com/yourtwitter)
-- **LinkedIn:** [yourlinkedinprofile](https://linkedin.com/in/yourprofile)
+- **LinkedIn:** [yourlinkedinprofile](https://www.linkedin.com/in/shoaibdanish42/)
 
 ## How to Contribute
 1. Fork the repository
