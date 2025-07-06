@@ -26,10 +26,10 @@ Please review our [Contributing](../Contributing.md) guidelines to learn how to 
 ### 8. Who maintains Lucy?
 The project is maintained by the community and developers passionate about music and AI. See the [Contributors](../Contributors.md) for a list of active members.
 
-### Q1: What is the primary purpose of this system?  
+### 9: What is the primary purpose of this system?  
 **A:** To deliver personalized music recommendations based on user listening history and preferences using AI and machine learning.
 
-### Q2: How do I install the system?  
+### 10: How do I install the system?  
 **A:**  
 1. Clone the repository  
 2. Set up a virtual environment  
