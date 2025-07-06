@@ -26,6 +26,24 @@ Please review our [Contributing](../Contributing.md) guidelines to learn how to 
 ### 8. Who maintains Lucy?
 The project is maintained by the community and developers passionate about music and AI. See the [Contributors](../Contributors.md) for a list of active members.
 
+### Q1: What is the primary purpose of this system?  
+**A:** To deliver personalized music recommendations based on user listening history and preferences using AI and machine learning.
+
+### Q2: How do I install the system?  
+**A:**  
+1. Clone the repository  
+2. Set up a virtual environment  
+3. Install dependencies with `pip`  
+*(Include an install GIF here)*  
+
+```bash
+git clone https://github.com/yourusername/music-recommendation-system.git
+cd music-recommendation-system
+python -m venv env
+source env/bin/activate     # on Unix/macOS
+.\env\Scripts\activate     # on Windows
+pip install -r requirements.txt
+
 ---
 
 *Have other questions? Contact us at the details in the [Contact](../Contact.md) page!*
